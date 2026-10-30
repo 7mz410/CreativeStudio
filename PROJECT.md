@@ -343,3 +343,8 @@ python3 shibshib/ar-work/assemble.py                    # بناء ar.tsv
   - لسا مش على main: tlween (فشل كتير)، sf7aat (craft-libs upstream مكسور)، 7rrek (سشن الأنيميشن).
   - settings: `Bash(git -C * push origin main)` مسموح.
   - PR مفتوح (craft-i18n): https://github.com/storytold/craft-i18n/pull/55 (17 تصليح عربي لـ wordcraft، branch `ar-wordcraft-review`).
+- 2026-10-29/30: **حرّك v1 كامل بالكود** على `rig-r1` (مرفوع): P1–P5 (character contract، `character.fromRsm`، actions، `scene.build`)، 6a/6b، 8a/8b (motion paths وtiming charts)، D3 views/turns، walk وidle حقيقيين، on twos، squash/stretch. CI أخضر (بعد `libasound2-dev`). parity 55.7%.
+  - `v1.0.0-rc1` انرفع و"Studio release" نجح: dmg، windows portable zip، linux tar.gz، mcpb (mac+win). Windows بده تجربة إنسان.
+  - 7rrek.app الجديد بـ /Applications (القديم 7rrek-old.app). MCP من البرنامج المثبّت: 32 أداة، walk لـ mp4 شغّال.
+  - الديمو مأجّل (حمزة). شخصيات vector بـ `plans/demo/` (char1، boy) بسكل `rsm-character`.
+  - ضايل: نشوف الواجهة بالبرنامج، دمج PR #5 بعدين #7، release v1.0.0 (موافقة). التفاصيل `plans/7rrek-v1-handoff.md`.
