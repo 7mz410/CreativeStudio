@@ -348,3 +348,4 @@ python3 shibshib/ar-work/assemble.py                    # بناء ar.tsv
   - 7rrek.app الجديد بـ /Applications (القديم 7rrek-old.app). MCP من البرنامج المثبّت: 32 أداة، walk لـ mp4 شغّال.
   - الديمو مأجّل (حمزة). شخصيات vector بـ `plans/demo/` (char1، boy) بسكل `rsm-character`.
   - ضايل: نشوف الواجهة بالبرنامج، دمج PR #5 بعدين #7، release v1.0.0 (موافقة). التفاصيل `plans/7rrek-v1-handoff.md`.
+  - 2026-10-30: PR #5 انعمله merge على main (`38337138`). Windows rc1 جرّبه حمزة وشغّال. الـ release الجاي **v1.2.0** (v1.0.0 وv1.1.0 مستعملين)، بعد ما نشوف الواجهة.
